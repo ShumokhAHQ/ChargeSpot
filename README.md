@@ -5,7 +5,7 @@
 [![Firebase Hosting](https://img.shields.io/badge/Firebase-Hosting-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/docs/hosting)
 [![Live Demo](https://img.shields.io/badge/Live-Demo-16A36A)](https://chargespot-85611.web.app/)
 
-ChargeSpot is a responsive Flutter web application for locating EV charging stations, booking charging time slots, and managing charging-network data through separate Driver and Administrator experiences.
+ChargeSpot is a responsive Flutter web application for locating EV charging stations, booking charging time slots, and managing charging-network data through separate Driver and Administrator experiences.      
 
 ## Features
 
